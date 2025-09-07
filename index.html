@@ -28,8 +28,11 @@
             "https://upload.wikimedia.org/wikipedia/commons/2/26/Dice-6-b.svg"
         ];
 
-       
-       
+        function rollDice() {
+            var n = Math.floor(Math.random() * 6); // 0-5
+            document.getElementById("dice").src = dicePics[n];
+            document.getElementById("result").innerHTML = "You rolled a " + (n+1) + "!";
+        }
     </script>
 </body>
 </html>
